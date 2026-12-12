@@ -1,6 +1,6 @@
 <h1 align="center">Arthur Massimetti</h1>
 
-<h3 align="center">💻 Languages & Databases</h3>
+<h3 align="center">Languages & Databases</h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python"/>&nbsp;
@@ -15,7 +15,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="Oracle" title="Oracle"/>
 </p>
 
-<h3 align="center">🧩 Frameworks & Libraries</h3>
+<h3 align="center">Frameworks & Libraries</h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="Flask" title="Flask"/>&nbsp;
@@ -28,7 +28,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="40" alt="Selenium" title="Selenium"/>
 </p>
 
-<h3 align="center">🛠️ Infra & Tools</h3>
+<h3 align="center">Infra & Tools</h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" title="Linux"/>&nbsp;
@@ -43,7 +43,7 @@
 
 ---
 
-<h3 align="center">🔌 APIs & Platforms I integrate with</h3>
+<h3 align="center">APIs & Platforms I integrate with</h3>
 
 <p align="center"><sub><b>MESSAGING & MARKETING</b></sub></p>
 <p align="center">
